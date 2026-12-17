@@ -1,18 +1,6 @@
 #!/usr/bin/env python3
-"""Raspberry Pi backend for the University of Toledo pill-dispenser website.
+"""
 
-This server is intentionally matched to the API already used by index.html.
-Prototype hardware behavior:
-  - 4 independent dispenser servos
-  - 4 independent IR sensors (one sensor per dispenser)
-  - Slot 1 confirmed pair: Servo GPIO18 + IR GPIO17
-  - Selected slot servo runs at its configured SERVO_SPEEDS pulse width
-  - That slot's IR sensor stops the servo when a pill is detected
-  - The same IR sensor watches briefly for a second pill (double feed)
-
-Run on the Raspberry Pi, then open http://raspberrypi.local:8080
-Connection key default: toledo123
-Override with: PILL_API_TOKEN='your-key' python3 server.py
 """
 
 from __future__ import annotations
